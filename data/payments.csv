@@ -1,0 +1,14 @@
+payment_id,order_id,user_id,payment_date,method,amount,status,transaction_ref
+PM5001,O3001,U1001,2023-06-15,credit_card,147.97,captured,TXN-9A71Q
+PM5002,O3002,U1004,2023-05-02,bank_transfer,449.00,settled,TXN-4F83M
+PM5003,O3003,U1007,2023-07-28,paypal,124.99,pending,TXN-6K11B
+PM5004,O3004,U1002,2023-04-18,credit_card,89.00,refunded,TXN-1D55Z
+PM5005,O3005,U1010,2023-08-03,credit_card,288.99,settled,TXN-7P20L
+PM5006,O3006,U1012,2023-02-21,bank_transfer,519.98,settled,TXN-2S44C
+PM5007,O3007,U1005,2023-03-30,digital_wallet,90.94,captured,TXN-8M63R
+PM5008,O3008,U1014,2023-09-12,credit_card,199.00,pending,TXN-3V77J
+PM5009,O3009,U1009,2023-01-09,paypal,40.98,settled,TXN-5H10T
+PM5010,O3010,U1003,2023-10-01,credit_card,222.48,pending,TXN-6X92A
+PM5011,O3011,U1013,2023-07-04,credit_card,249.00,settled,TXN-4B18N
+PM5012,O3012,U1015,2023-06-27,digital_wallet,172.49,captured,TXN-9R05E
+

@@ -1,0 +1,17 @@
+user_id,first_name,last_name,email,phone,signup_date,loyalty_tier
+U1001,Ava,Hernandez,ava.hernandez@example.com,555-0101,2022-01-12,Gold
+U1002,Liam,Patel,liam.patel@example.com,555-0102,2021-11-04,Silver
+U1003,Noah,Kim,noah.kim@example.com,555-0103,2023-03-19,Bronze
+U1004,Emma,Lopez,emma.lopez@example.com,555-0104,2020-08-23,Platinum
+U1005,Olivia,Nguyen,olivia.nguyen@example.com,555-0105,2022-07-30,Gold
+U1006,William,Garcia,william.garcia@example.com,555-0106,2021-05-14,Bronze
+U1007,Sophia,Ramirez,sophia.ramirez@example.com,555-0107,2023-01-08,Silver
+U1008,James,Chen,james.chen@example.com,555-0108,2020-02-27,Gold
+U1009,Isabella,Wilson,isabella.wilson@example.com,555-0109,2022-10-02,Bronze
+U1010,Mia,Anderson,mia.anderson@example.com,555-0110,2021-09-18,Silver
+U1011,Lucas,Martinez,lucas.martinez@example.com,555-0111,2023-04-11,Bronze
+U1012,Charlotte,Davis,charlotte.davis@example.com,555-0112,2019-12-05,Platinum
+U1013,Benjamin,Scott,ben.scott@example.com,555-0113,2022-05-26,Gold
+U1014,Amelia,Young,amelia.young@example.com,555-0114,2021-02-15,Silver
+U1015,Elijah,Brown,elijah.brown@example.com,555-0115,2023-06-07,Bronze
+

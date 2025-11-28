@@ -1,0 +1,14 @@
+product_id,name,category,price,stock_qty,status,created_at
+P2001,Wireless Earbuds,Electronics,79.99,150,active,2022-02-10
+P2002,Smartwatch Series 5,Electronics,199.00,80,active,2021-12-05
+P2003,Organic Cotton Hoodie,Apparel,58.50,200,active,2020-09-14
+P2004,Leather Backpack,Accessories,129.99,65,active,2022-08-19
+P2005,Standing Desk Pro,Furniture,449.00,25,preorder,2023-05-02
+P2006,Stainless Steel Water Bottle,Home & Kitchen,24.00,320,active,2019-11-22
+P2007,Bamboo Sheet Set,Home & Kitchen,119.00,40,discontinued,2020-04-30
+P2008,Gaming Mouse X,Electronics,59.95,175,active,2021-03-11
+P2009,Ceramic Planter Set,Home & Garden,34.99,110,active,2022-06-21
+P2010,Trail Running Shoes,Footwear,139.50,90,active,2023-01-25
+P2011,4K Action Camera,Electronics,249.00,55,active,2022-09-07
+P2012,Noise-Reducing Curtains,Home & Garden,89.00,70,active,2020-12-18
+
